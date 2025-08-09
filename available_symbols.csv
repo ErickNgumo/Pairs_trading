@@ -1,0 +1,31 @@
+Symbol,Category,HasData,Info
+EURUSDz,Forex,True,6216 bars from 2023-01-02 01:00:00 to 2023-12-30 00:00:00
+GBPUSDz,Forex,True,6216 bars from 2023-01-02 01:00:00 to 2023-12-30 00:00:00
+USDJPYz,Forex,True,6216 bars from 2023-01-02 01:00:00 to 2023-12-30 00:00:00
+AUDUSDz,Forex,True,6216 bars from 2023-01-02 01:00:00 to 2023-12-30 00:00:00
+USDCADz,Forex,True,6216 bars from 2023-01-02 01:00:00 to 2023-12-30 00:00:00
+USDCHFz,Forex,True,6216 bars from 2023-01-02 01:00:00 to 2023-12-30 00:00:00
+NZDUSDz,Forex,True,6216 bars from 2023-01-02 01:00:00 to 2023-12-30 00:00:00
+EURGBPz,Forex,True,6216 bars from 2023-01-02 01:00:00 to 2023-12-30 00:00:00
+XAUUSDz,Commodities,True,5887 bars from 2023-01-03 02:00:00 to 2023-12-30 00:00:00
+XAGUSDz,Commodities,True,5887 bars from 2023-01-03 02:00:00 to 2023-12-30 00:00:00
+USOILz,Commodities,True,5886 bars from 2023-01-03 02:00:00 to 2023-12-30 00:00:00
+UKOILz,Commodities,True,5333 bars from 2023-01-03 04:00:00 to 2023-12-29 22:00:00
+XNGUSDz,Commodities,True,5886 bars from 2023-01-03 02:00:00 to 2023-12-30 00:00:00
+XCUUSDz,Commodities,True,3081 bars from 2023-04-26 18:00:00 to 2023-12-29 21:00:00
+COFFEEz,Commodities,False,Symbol not found
+SUGARz,Commodities,False,Symbol not found
+COTTONz,Commodities,False,Symbol not found
+COCOAz,Commodities,False,Symbol not found
+WHEATz,Commodities,False,Symbol not found
+CORNz,Commodities,False,Symbol not found
+SOYBEANz,Commodities,False,Symbol not found
+USTECz,Indices,True,5752 bars from 2023-01-03 02:00:00 to 2023-12-29 23:00:00
+US500z,Indices,True,5752 bars from 2023-01-03 02:00:00 to 2023-12-29 23:00:00
+US30z,Indices,True,5752 bars from 2023-01-03 02:00:00 to 2023-12-29 23:00:00
+DE30z,Indices,True,5713 bars from 2023-01-02 03:00:00 to 2023-12-29 23:00:00
+UK100z,Indices,True,5601 bars from 2023-01-03 04:00:00 to 2023-12-29 15:00:00
+BTCUSDz,Crypto,True,8737 bars from 2023-01-01 00:00:00 to 2023-12-31 00:00:00
+ETHUSDz,Crypto,True,8737 bars from 2023-01-01 00:00:00 to 2023-12-31 00:00:00
+ADAUSDz,Crypto,True,8736 bars from 2023-01-01 00:00:00 to 2023-12-31 00:00:00
+SOLUSDz,Crypto,True,8736 bars from 2023-01-01 00:00:00 to 2023-12-31 00:00:00
